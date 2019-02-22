@@ -31,10 +31,13 @@
 | `created_at` | datetime  | not null              |             |
 | `updated_at` | datetime  | not null              |             |
 
-* index on `:body`, `:chatroom_id`, `:author_id` `:parent_id`
-* `:author_id` references `users`
-* `:chatroom_id` references `chatrooms`
-* `:parent_id` references `messages`
+* index on `:chatroom_id`
+* index on `:author_id`
+* index on `:parent_id`
+* index on `:body`
+* `:author_id` references `users` `id`
+* `:chatroom_id` references `chatrooms` `id`
+* `:parent_id` references `messages` `id`
 
 ---
 ### `chatrooms`
@@ -49,7 +52,7 @@
 | `created_at`| datetime  | not null              |             |
 | `updated_at`| datetime  | not null              |             |
 
-* `:admin_id` references `users`
+* `:admin_id` references `users` `id`
 * `:type` (Model level validation: `inclusion: { in: [channel, direct_message] }`
 
 ---
@@ -66,9 +69,9 @@
 
 * index on `[:chatroom_id, :user_id], unique: true`
 * index on `[:chatroom_id, :user_id, last_read_message]`
-* `:user_id` references `users`
-* `:chatroom_id` references `chatrooms`
-* `:last_read_message` references `messages`
+* `:user_id` references `users` `id`
+* `:chatroom_id` references `chatrooms` `id`
+* `:last_read_message` references `messages` `id`
 
 ---
 ### `stars`
@@ -82,8 +85,8 @@
 | `updated_at`   | datetime  | not null              |             |
 
 * index on `[:user_id, :starrable_id, :starrable_type], unique: true`
-* `:user_id` references `users`
-* `:starrable` references either `messages` or `chatrooms`
+* `:user_id` references `users` `id`
+* `:starrable` references either `messages` `id` or `chatrooms` `id`
 
 ---
 
@@ -98,8 +101,8 @@
 | `updated_at` | datetime  | not null              |             |
 
 * index on `[:chatroom_id, :message_id], unique: true`
-* `:message_id` references `messages`
-* `:chatroom_id` references `chatrooms`
+* `:message_id` references `messages` `id`
+* `:chatroom_id` references `chatrooms` `id`
 
 ---
 
@@ -115,9 +118,9 @@
 | `updated_at`| datetime  | not null              |             |
 
 * index on `[:message_id, :user_id, emoji_id], unique: true`
-* `:user_id` references `users`
-* `:message_id` references `messages`
-* `:emoji_id` references `emojis`
+* `:user_id` references `users` `id`
+* `:message_id` references `messages` `id`
+* `:emoji_id` references `emojis` `id`
 
 ---
 
