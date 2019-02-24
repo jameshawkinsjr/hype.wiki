@@ -183,7 +183,7 @@
         chatroomForm: ["That name is already taken by another channel."],
     },
     session: {
-        currentUserId: 5
+        currentUser: 5
     }
 }
 ```
