@@ -4,34 +4,34 @@
         users: {
             1: {
                 id: 1,
-                fullName: "Minch Yoda",
-                alias: "Yoda"
-                profilePhoto: "https://upload.wikimedia.org/wikipedia/en/9/9b/Yoda_Empire_Strikes_Back.png"
+                fullName: "Michael Scott",
+                alias: null,
+                profilePhoto: "https://upload.wikimedia.org/wikipedia/en/d/dc/MichaelScott.png"
             },
             2: {
                 id: 2,
-                fullName: "Thomas A. Anderson",
-                alias: "Neo",
-                profilePhoto: "https://upload.wikimedia.org/wikipedia/en/c/c6/NeoTheMatrix.jpg"
+                fullName: "James Halpert",
+                alias: "Jim Halpert",
+                profilePhoto: "https://upload.wikimedia.org/wikipedia/en/7/7e/Jim-halpert.jpg"
             }
             3: {
                 id: 3,
-                fullName: "Breanna Johnson",
-                alias: null,
-                profilePhoto: "https://randomuser.me/api/portraits/women/31.jpg"
+                fullName: "Andy Bernard",
+                alias: "Nard Dog",
+                profilePhoto: "https://upload.wikimedia.org/wikipedia/en/8/84/Andy_Bernard_photoshot.jpg"
             }
         },
         messages: {
             1: {
                 id: 1,
-                body: "You can't generate the firewall without generating the primary SDD protocol!",
+                body: "I earned that job! I was personally chosen after Robert was chosen and quit.",
                 chatroomId: 4,
                 authorId: 2,
                 parentId: null
             },
             2: {
                 id: 2,
-                body: "Difficult to see. Always in motion is the future...",
+                body: "Would I rather be feared or loved? Easy. Both. I want people to be afraid of how much they love me.",
                 chatroomId: 2,
                 authorId: 1,
                 parentId: 7
@@ -183,7 +183,7 @@
         chatroomForm: ["That name is already taken by another channel."],
     },
     session: {
-        currentUser: 5
+        currentUserId: 5
     }
 }
 ```
