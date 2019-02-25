@@ -5,4 +5,4 @@
 * [Sample State](https://github.com/jameshawkinsjr/hype/wiki/Sample-State)
    * **Routes**
    * [Frontend Routes & Components](https://github.com/jameshawkinsjr/hype/wiki/Frontend-Routes-&-Components)
-   * [Backend Routes] (https://github.com/jameshawkinsjr/hype/wiki/Backend-Routes)
+   * [Backend Routes](https://github.com/jameshawkinsjr/hype/wiki/Backend-Routes)
