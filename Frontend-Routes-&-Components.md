@@ -16,7 +16,7 @@ The following routes will render their respective components below the `NavBar`:
 
 #### `/login`
 
- * `SessionForm`
+ * `LoginForm`
 
 #### `/signup`
 
