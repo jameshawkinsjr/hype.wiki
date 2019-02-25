@@ -1,4 +1,12 @@
-# Real-time chat app **Hype** - Slack Clone
+<p align="center">
+  <a href="https://hype-chat.com/">
+    <img src="https://github.com/jameshawkinsjr/hype/blob/master/app/assets/images/hype_large.png" alt="hype logo" width="150">
+  </a>
+</p>
+
+# Real-time chat app **hype** - Slack Clone
+
+
 
 [MVP List](https://github.com/jameshawkinsjr/hype/wiki/MVP-List)
 
