@@ -27,12 +27,14 @@ The following routes will render their respective components below the `NavBar`:
  * `ChatroomIndex`
    * `ChatroomItem`
  * `ChatroomShow`
+   * `MessageItem`
 
 #### `/chatrooms/:chatroom_id/users`
 
  * `ChatroomIndex`
    * `ChatroomIndexItem`
  * `ChatroomShow`
+   * `MessageItem`
  * `UsersIndex`
    * `UsersIndexItem`
 
@@ -41,6 +43,7 @@ The following routes will render their respective components below the `NavBar`:
  * `ChatroomIndex`
    * `ChatroomItem`
  * `ChatroomShow`
+   * `MessageItem`
  * `UserShow`
 
 #### `/chatrooms/:chatroom_id/user/:userId/edit`
