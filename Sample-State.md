@@ -6,18 +6,24 @@
                 id: 1,
                 fullName: "Michael Scott",
                 alias: null,
+                starredMessages: [2,1,4],
+                starredChatrooms: [],
                 profilePhoto: "https://upload.wikimedia.org/wikipedia/en/d/dc/MichaelScott.png"
             },
             2: {
                 id: 2,
                 fullName: "James Halpert",
                 alias: "Jim Halpert",
+                starredMessages: [],
+                starredChatrooms: [11,44],
                 profilePhoto: "https://upload.wikimedia.org/wikipedia/en/7/7e/Jim-halpert.jpg"
             }
             3: {
                 id: 3,
                 fullName: "Andy Bernard",
                 alias: "Nard Dog",
+                starredMessages: [4],
+                starredChatrooms: [],
                 profilePhoto: "https://upload.wikimedia.org/wikipedia/en/8/84/Andy_Bernard_photoshot.jpg"
             }
         },
@@ -27,28 +33,32 @@
                 body: "I earned that job! I was personally chosen after Robert was chosen and quit.",
                 chatroomId: 4,
                 authorId: 2,
-                parentId: null
+                parentId: null,
+                reactionIds: [2,1,4],
             },
             2: {
                 id: 2,
                 body: "Would I rather be feared or loved? Easy. Both. I want people to be afraid of how much they love me.",
                 chatroomId: 2,
                 authorId: 1,
-                parentId: 7
+                parentId: 7,
+                reactionIds: [],
             },
             3: {
                 id: 3,
                 body: "i'm running late lmk if you want to push the meeting back",
                 chatroomId: 1,
                 authorId: 5,
-                parentId: null
+                parentId: null,
+                reactionIds: [5,6],
             },
             4: {
                 id: 4,
                 body: "sounds good -- I'm not really ready for it yet anyway",
                 chatroomId: 1,
                 authorId: 6,
-                parentId: 3
+                parentId: 3,
+                reactionIds: [7],
             }
         },
         chatrooms: {
@@ -57,21 +67,24 @@
                 title: "general",
                 topic: "A place for general conversation",
                 type: "channel",
-                adminId: 1
+                adminId: 1,
+                pinnedMessageIds: [2,4],
             },
             2: {
                 id: 2,
                 title: null,
                 topic: "quick chat about indexing the haptic xml pixel",
                 type: "direct_message",
-                adminId: 2
+                adminId: 2,
+                pinnedMessageIds: [11],
             },
             3: {
                 id: 3,
                 title: "Performance Reviews",
                 topic: "Channel to discuss specifics about the upcoming perf cycle",
                 type: "channel",
-                adminId: 7
+                adminId: 7,
+                pinnedMessageIds: [],
             }
         },
         chatroomSubscriptions: {
