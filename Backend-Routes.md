@@ -18,14 +18,14 @@
 
 ### `chatrooms`
 * **`GET /api/chatrooms`**
-   * Returns relevant chatrooms (filtered by data/params)
+   * Returns relevant chatrooms (filtered by given params)
 * **`GET /api/chatrooms/:id`**
    * Returns details about an individual chatroom
 
 ### `messages`
-* **`GET /api/chatrooms/:chatroom_id/messages`**
-   * Returns all of the messages for a specific chatroom
-* **`POST /api/chatrooms/:chatroom_id/messages`**
+* **`GET /api/messages`**
+   * Returns all relevant messages (filtered by given params)
+* **`POST /api/messages`**
    * Adds message to chatroom
 * **`GET /api/messages/:id`**
    * Returns details about a specific message
@@ -35,23 +35,21 @@
    * Deletes message from chatroom
 
 ### `stars`
-* **`POST /api/messages/:message_id/stars`**
-   * Star a message
-* **`POST /api/chatrooms/:chatroom_id/stars`**
-   * Star a chatroom
+* **`POST /api/stars`**
+   * Stars a message or a chatroom
 * **`DELETE /api/stars/:id`**
    * Remove a star from a chatroom or message
 
 ### `pinnedMessages`
-* **`POST /api/chatrooms/:chatroom_id/messages/:message_id/stars`**
-   * Pins a message to a chatroom
-* **`DELETE /api/chatrooms/:chatroom_id/messages/:message_id/stars/:id`**
+* **`POST /api/pinnedMessages`**
+   * Pins a message to a chatroom (filtered by given params)
+* **`DELETE /api/pinnedMessages/:id`**
    * Remove a pinned message from a chatroom
 
 ### `reactions`
-* **`POST /api/messages/:message_id/reactions`**
+* **`POST /api/reactions`**
    * Adds a reaction to a message
-* **`DELETE /api/stars/:id`**
+* **`DELETE /api/reactions/:id`**
    * Removes a reaction from a message
 
 ##### Note: `stars`, `pinnedMessages`, and `reactions` don't have their own `GET` routes as this information is returned through the api calls for `users`, `chatrooms`, and `messages`, respectively. This can be seen in the [Sample State](https://github.com/jameshawkinsjr/hype/wiki/Sample-State)
