@@ -20,7 +20,7 @@ The following routes will render their respective components below the `NavBar`:
 
 #### `/signup`
 
- * `SessionForm`
+ * `SignupForm`
 
 #### `/chatrooms/:chatroomId`
 
