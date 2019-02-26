@@ -41,9 +41,9 @@
    * Remove a star from a chatroom or message
 
 ### `pinnedMessages`
-* **`POST /api/pinnedMessages`**
+* **`POST /api/pinned_messages`**
    * Pins a message to a chatroom (filtered by given params)
-* **`DELETE /api/pinnedMessages/:id`**
+* **`DELETE /api/pinned_messages/:id`**
    * Remove a pinned message from a chatroom
 
 ### `reactions`
