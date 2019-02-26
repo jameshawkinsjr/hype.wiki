@@ -90,21 +90,21 @@
         chatroomSubscriptions: {
             1: {
                 id: 1,
-                chatroomID: 3,
-                userID: 1,
-                lastReadMessageID: 8
+                chatroomId: 3,
+                userId: 1,
+                lastReadMessageId: 8
             },
             2: {
                 id: 2,
-                chatroomID: 1,
-                userID: 4,
-                lastReadMessageID: 10
+                chatroomId: 1,
+                userId: 4,
+                lastReadMessageId: 10
             },
             3: {
                 id: 3,
-                chatroomID: 1,
-                userID: 6,
-                lastReadMessageID: 3
+                chatroomId: 1,
+                userId: 6,
+                lastReadMessageId: 3
             }
         },
         stars: {
@@ -112,19 +112,19 @@
                 id: 1,
                 starrableId: 8,
                 starrableType: 'chatroom',
-                userID: 1,
+                userId: 1,
             },
             2: {
                 id: 2,
                 starrableId: 1,
                 starrableType: 'direct_message',
-                userID: 9,
+                userId: 9,
             },
             3: {
                 id: 3,
                 starrableId: 3,
                 starrableType: 'chatroom',
-                userID: 1,
+                userId: 1,
             },
             4: {
                 id: 4,
@@ -136,17 +136,17 @@
         pinnedMessages: {
             1: {
                 id: 1,
-                chatroomID: 1,
+                chatroomId: 1,
                 messageId: 9,
             },
             2: {
                 id: 2,
-                chatroomID: 7,
+                chatroomId: 7,
                 messageId: 43,
             },
             3: {
                 id: 3,
-                chatroomID: 11,
+                chatroomId: 11,
                 messageId: 33,
             }
         },
@@ -154,20 +154,20 @@
             1: {
                 id: 1,
                 emojiId: 11,
-                messageID: 47,
-                userID: 3,
+                messageId: 47,
+                userId: 3,
             },
             2: {
                 id: 2,
                 emojiId: 4,
-                messageID: 55,
-                userID: 4,
+                messageId: 55,
+                userId: 4,
             },
             3: {
                 id: 3,
                 emojiId: 9,
-                messageID: 33,
-                userID: 8,
+                messageId: 33,
+                userId: 8,
             }
         },
         emojis: {
