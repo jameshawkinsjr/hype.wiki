@@ -46,7 +46,7 @@
 | `id`        | integer   | not null, primary key |             |
 | `title`     | string    | indexed               |             |
 | `topic`     | string    | not null              |             |
-| `type`      | string    | not null              |             |
+| `chatroom_type`      | string    | not null              |             |
 | `admin_id`  | integer   | not null              | true        |
 | `created_at`| datetime  | not null              |             |
 | `updated_at`| datetime  | not null              |             |
