@@ -7,7 +7,7 @@
 # Real-time chat app **hype** - Slack Clone
 
 
-
+**Details**  
 [MVP List](https://github.com/jameshawkinsjr/hype/wiki/MVP-List)
 
 **Schema**  
