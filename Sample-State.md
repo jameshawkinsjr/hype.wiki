@@ -196,7 +196,8 @@
         chatroomForm: ["That name is already taken by another channel."],
     },
     session: {
-        currentUserId: 5
+        currentUserId: 5,
+        landingPageEmail: null
     }
 }
 ```
