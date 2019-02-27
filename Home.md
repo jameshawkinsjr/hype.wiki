@@ -6,9 +6,10 @@
 
 # _hype_: Real-time messaging & Slack clone
 
+**[hype Live](http://www.hype-chat.com/#/)**  
 
-**Details**
-[hype Live](http://www.hype-chat.com/#/)   
+
+**Details**   
 [MVP List](https://github.com/jameshawkinsjr/hype/wiki/MVP-List)
 
 **Schema**  
