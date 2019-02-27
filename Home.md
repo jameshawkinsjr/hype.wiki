@@ -6,7 +6,7 @@
 
 # _hype_: Real-time messaging & Slack clone
 
-**[hype Live](http://www.hype-chat.com/#/)**  
+**[View this project live](http://hype-chat.com/)**  
 
 
 **Details**   
