@@ -27,6 +27,8 @@
    * Returns all relevant messages (filtered by given params)
 * **`POST /api/messages`**
    * Adds message to chatroom
+* **`GET /api/chatrooms/:id/messages`**
+   * Returns all messages for an individual chatroom
 * **`GET /api/messages/:id`**
    * Returns details about a specific message
 * **`PATCH /api/messages/:id`**
