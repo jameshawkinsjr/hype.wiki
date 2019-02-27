@@ -24,7 +24,7 @@
 | column name  | data type | details               | foreign key |
 |--------------|-----------|-----------------------|-------------|
 | `id`         | integer   | not null, primary key |             |
-| `body`       | text      | not null, indexed     |             |
+| `body`       | text      | not null              |             |
 | `chatroom_id`| integer   | not null, indexed     | true        |
 | `author_id`  | integer   | not null, indexed     | true        |
 | `parent_id`  | integer   | indexed               | true        |
@@ -34,7 +34,6 @@
 * index on `:chatroom_id`
 * index on `:author_id`
 * index on `:parent_id`
-* index on `:body`
 * `:author_id` references `users` `id`
 * `:chatroom_id` references `chatrooms` `id`
 * `:parent_id` references `messages` `id`
@@ -45,7 +44,7 @@
 | column name | data type | details               | foreign key |
 |-------------|-----------|-----------------------|-------------|
 | `id`        | integer   | not null, primary key |             |
-| `title`     | string    |                       |             |
+| `title`     | string    | indexed               |             |
 | `topic`     | string    | not null              |             |
 | `type`      | string    | not null              |             |
 | `admin_id`  | integer   | not null              | true        |
