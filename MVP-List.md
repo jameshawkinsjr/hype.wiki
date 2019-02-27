@@ -9,19 +9,25 @@ With hype, users can chat with other users in real-time via direct messages, gro
 * Users can use a demo login to try the site
 * Users can't see or use certain features without being logged in (sending messages, viewing chatrooms)
 
-### 3. Messages (03/03/2019, 3 days) - CRUD
+### 3. Messages (03/02/2019, 2 days) - CRUD
 * Logged-in users can:
    * Send messages
    * See a list of sent messages
    * Delete their own messages
 
-### 4. Chatrooms (03/06/2019, 3 days) - CRUD
+### 4. Direct Messages (03/04/2019, 2 days) - CRUD
 * Logged-in users can:
-   * Create new chatrooms (Channels, direct messages, group chats)
+   * Direct Message one another
    * Smooth navigation between chatrooms
    * Slack-like styling
 
-### 5. User & Chatroom Search (03/07/2019, 1 days)
+### 5. Channels & Group Chats (03/06/2019, 2 days) - CRUD
+* Logged-in users can:
+   * Create new channels and group chats
+   * Smooth navigation between chatrooms
+   * Slack-like styling
+
+### 6. User & Chatroom Search (03/07/2019, 1 days)
 * Logged-in users can:
    * Users can search for chatrooms to join
    * Users can search for other users to direct message
