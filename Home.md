@@ -4,7 +4,7 @@
   </a>
 </p>
 
-# Real-time chat app **hype** - Slack Clone
+# _hype_: Real-time messaging & Slack clone
 
 
 **Details**  
